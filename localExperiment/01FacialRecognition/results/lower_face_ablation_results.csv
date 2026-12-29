@@ -1,0 +1,5 @@
+﻿Experiment,Features,Accuracy,Macro_F1
+Lower Face Baseline,"F3, F4, F5",0.54,0.5189455262897261
+Without F3,"F4, F5",0.452,0.4395785898490091
+Without F4,"F3, F5",0.487,0.46932110752980094
+Without F5,"F3, F4",0.54,0.5205853222131905

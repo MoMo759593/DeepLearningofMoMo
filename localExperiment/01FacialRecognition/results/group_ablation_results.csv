@@ -1,0 +1,4 @@
+﻿Experiment,Features,Accuracy,Macro_F1
+Full Model,"F1, F2, F3, F4, F5",0.544,0.5244720346332825
+Lower Face Only,"F3, F4, F5",0.54,0.5189455262897261
+Upper/Mid Face Only,"F1, F2",0.461,0.4506802785406664

@@ -1,0 +1,21 @@
+﻿Experiment,Class,Recall
+Lower Face Baseline,Heart,0.345
+Lower Face Baseline,Oblong,0.825
+Lower Face Baseline,Oval,0.225
+Lower Face Baseline,Round,0.535
+Lower Face Baseline,Square,0.77
+Without F3,Heart,0.245
+Without F3,Oblong,0.745
+Without F3,Oval,0.27
+Without F3,Round,0.385
+Without F3,Square,0.615
+Without F4,Heart,0.325
+Without F4,Oblong,0.825
+Without F4,Oval,0.205
+Without F4,Round,0.45
+Without F4,Square,0.63
+Without F5,Heart,0.34
+Without F5,Oblong,0.81
+Without F5,Oval,0.25
+Without F5,Round,0.52
+Without F5,Square,0.78
